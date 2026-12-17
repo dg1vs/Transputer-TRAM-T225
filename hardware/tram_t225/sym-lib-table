@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Transputer") (type "KiCad") (uri "${KIPRJMOD}/../libs/Transputer-Kicad-Library/Transputer.kicad_sym") (options "") (descr ""))
+	(lib (name "CY7C1021D") (type "KiCad") (uri "/Users/ks/Downloads/CY7C1021D.kicad_sym") (options "") (descr ""))
+)
